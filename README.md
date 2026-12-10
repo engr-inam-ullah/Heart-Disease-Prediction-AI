@@ -1,6 +1,6 @@
 # ❤️ Heart Disease Prediction AI
 
-🌐 **Live Website:** https://inamullah0875.pythonanywhere.com/
+🌐 **Live Website:** https://heart-disease-prediction-ai-seven.vercel.app/login
 
 A machine learning web application for heart disease prediction, built with Python, Flask, Pandas, and Scikit-learn.
 
